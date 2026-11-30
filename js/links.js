@@ -27,31 +27,31 @@ window.SKF_CONFIG = {
   handle: "@seoul.kfinds",
   pageTitle: "Viral Korean Daiso & K-Beauty Finds",
   tagline: "Viral Korean Daiso & K-Beauty Finds 🇰🇷✨",
-  statusLine: "First curated picks dropping this week.",
+  statusLine: "Three picks from our first reel — all live now.",
   instagram: "https://www.instagram.com/seoul.kfinds/",
 
   links: [
     {
-      label: "YesStyle — K-Beauty Picks",
-      note: "Skincare & makeup that actually sells out in Seoul",
-      emoji: "🧴",
-      url: "",
+      label: "VT - Reedle Shot 100 Mini (30ml)",
+      note: "The tingle is real — start with the mini · US$ 17.14",
+      emoji: "🧪",
+      url: "https://www.yesstyle.com/en/vt-reedle-shot-100-mini-30ml/info.html/pid.1135030390",
       code: "",
       tag: "Shop"
     },
     {
-      label: "Daiso Korea — Viral Finds",
-      note: "The under-$5 items everyone keeps posting",
-      emoji: "🛍️",
-      url: "",
+      label: "COSRX - Acne Pimple Master Patch (24 patches)",
+      note: "Put one on, sleep, wake up calmer · US$ 4.20",
+      emoji: "🩹",
+      url: "https://www.yesstyle.com/en/cosrx-acne-pimple-master-patch-24-patches/info.html/pid.1052684647",
       code: "",
       tag: "Shop"
     },
     {
-      label: "K-Beauty Starter Kit",
-      note: "Five steps, one routine, zero guesswork",
-      emoji: "✨",
-      url: "",
+      label: "Beauty of Joseon - Relief Sun (50ml, SPF50+ PA++++)",
+      note: "Sunscreen that feels like moisturizer · US$ 14.40",
+      emoji: "☀️",
+      url: "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-rice-probiotics-50ml/info.html/pid.1137908658",
       code: "",
       tag: "Shop"
     }
