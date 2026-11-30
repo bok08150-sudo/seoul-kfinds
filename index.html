@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seoul K-Finds — Viral Korean Daiso &amp; K-Beauty Finds</title>
+<meta name="description" content="Curating viral Korean Daiso and K-Beauty finds. Real picks worth the hype — first curated picks dropping this week.">
+<meta name="theme-color" content="#FFF6EC">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seoul K-Finds">
+<meta property="og:description" content="Curating viral Korean Daiso & K-Beauty finds 🇰🇷✨ First curated picks dropping this week.">
+<meta property="og:url" content="https://bok08150-sudo.github.io/seoul-kfinds/">
+<meta property="og:image" content="https://bok08150-sudo.github.io/seoul-kfinds/assets/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seoul K-Finds">
+<meta name="twitter:description" content="Curating viral Korean Daiso & K-Beauty finds 🇰🇷✨">
+<meta name="twitter:image" content="https://bok08150-sudo.github.io/seoul-kfinds/assets/logo.png">
+
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://bok08150-sudo.github.io/seoul-kfinds/">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="logo-ring">
+      <img class="logo" src="assets/logo.png" alt="Seoul K-Finds logo" width="96" height="96">
+    </div>
+    <h1 class="brand" id="brand">Seoul K-Finds</h1>
+    <p class="handle" id="handle">@seoul.kfinds</p>
+    <p class="tagline" id="tagline">Viral Korean Daiso &amp; K-Beauty Finds 🇰🇷✨</p>
+
+    <div class="status-pill">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Coming Soon</span>
+    </div>
+    <p class="status-line" id="statusLine">First curated picks dropping this week.</p>
+  </header>
+
+  <main>
+    <ul class="links" id="links" aria-label="Curated picks"></ul>
+
+    <a class="insta" id="instagram" href="https://www.instagram.com/seoul.kfinds/" rel="me noopener">
+      <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/>
+      </svg>
+      <span>Follow @seoul.kfinds</span>
+    </a>
+  </main>
+
+  <footer class="foot">
+    <p class="disclosure">Some links may be affiliate links. If you buy through them, we may earn a small commission — at no extra cost to you.</p>
+    <p class="copy">Seoul K-Finds</p>
+  </footer>
+
+</div>
+
+<script src="js/links.js"></script>
+<script>
+(function () {
+  var cfg = window.SKF_CONFIG || {};
+
+  function setText(id, value) {
+    if (!value) return;
+    var el = document.getElementById(id);
+    if (el) el.textContent = value;
+  }
+
+  setText('brand', cfg.brand);
+  setText('handle', cfg.handle);
+  setText('tagline', cfg.tagline);
+  setText('statusLine', cfg.statusLine);
+  if (cfg.brand) document.title = cfg.brand + ' — ' + (cfg.pageTitle || document.title);
+
+  if (cfg.instagram) {
+    var ig = document.getElementById('instagram');
+    ig.href = cfg.instagram;
+    if (cfg.handle) ig.lastElementChild.textContent = 'Follow ' + cfg.handle;
+  }
+
+  var list = document.getElementById('links');
+  var links = cfg.links || [];
+
+  links.forEach(function (item) {
+    var li = document.createElement('li');
+
+    var isLive = item.url && item.url.trim() !== '';
+    var el = document.createElement(isLive ? 'a' : 'div');
+    el.className = 'link-card' + (isLive ? ' is-live' : ' is-soon');
+
+    if (isLive) {
+      el.href = item.url;
+      el.target = '_blank';
+      el.rel = 'noopener sponsored';
+    } else {
+      el.setAttribute('aria-disabled', 'true');
+    }
+
+    var thumb = document.createElement('span');
+    thumb.className = 'thumb';
+    thumb.textContent = item.emoji || '✨';
+
+    var body = document.createElement('span');
+    body.className = 'body';
+
+    var label = document.createElement('span');
+    label.className = 'label';
+    label.textContent = item.label || '';
+
+    var noteText = item.note || '';
+    if (isLive && item.code) {
+      noteText = (noteText ? noteText + ' · ' : '') + 'Code: ' + item.code;
+    }
+
+    var note = document.createElement('span');
+    note.className = 'note';
+    note.textContent = noteText;
+
+    body.appendChild(label);
+    if (noteText) body.appendChild(note);
+
+    var tag = document.createElement('span');
+    tag.className = 'tag';
+    tag.textContent = isLive ? (item.tag || 'Shop') : 'Soon';
+
+    el.appendChild(thumb);
+    el.appendChild(body);
+    el.appendChild(tag);
+
+    li.appendChild(el);
+    list.appendChild(li);
+  });
+})();
+</script>
+</body>
+</html>
