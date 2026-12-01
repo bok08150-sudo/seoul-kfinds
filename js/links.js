@@ -27,10 +27,18 @@ window.SKF_CONFIG = {
   handle: "@seoul.kfinds",
   pageTitle: "Viral Korean Daiso & K-Beauty Finds",
   tagline: "Viral Korean Daiso & K-Beauty Finds 🇰🇷✨",
-  statusLine: "Three picks from our first reel — all live now.",
+  statusLine: "Today's pick: the peel-off night mask — 39% off at US$21.90.",
   instagram: "https://www.instagram.com/seoul.kfinds/",
 
   links: [
+    {
+      label: "medicube - Collagen Night Wrapping Mask (75ml)",
+      note: "Peel off dull skin overnight · US$ 21.90 (39% OFF)",
+      emoji: "🌙",
+      url: "https://www.yesstyle.com/en/medicube-collagen-night-wrapping-mask-75ml/info.html/pid.1124066780",
+      code: "",
+      tag: "Shop"
+    },
     {
       label: "VT - Reedle Shot 100 Mini (30ml)",
       note: "The tingle is real — start with the mini · US$ 17.14",
